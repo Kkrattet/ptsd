@@ -1,0 +1,1075 @@
+/*************** Reset *******************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+h2 {
+  font-family: k2d, sans-serif;
+}
+h3 {
+  font-family: "Baloo Tamma 2", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+}
+p {
+  font-family: "Inter", sans-serif;
+  font-weight: bolder;
+  font-style: normal;
+}
+a {
+  font-family: "Baloo Tamma 2", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 80;
+  font-style: normal;
+} /******************* Menu ****************/
+nav {
+  position: absolute;
+  width: 100%;
+}
+.burger {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.line {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background: white;
+  margin: 5px 0;
+}
+.menu {
+  position: absolute;
+  top: 60px;
+  right: 20px;
+  list-style: none;
+  text-align: right;
+  opacity: 0;
+  transform: translateY(-10px);
+  pointer-events: none;
+  transition: all 0.3s ease;
+}
+.menu.active {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+.menu li {
+  margin: 12px 0;
+}
+.menu a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+.menu a:hover {
+  color: #ff6a00;
+}
+
+/******************* Hero ****************/
+.hero-header {
+  background: url(img/forsideimg.png) center/cover no-repeat;
+  height: 72vh;
+  filter: brightness(1);
+}
+header div {
+  display: block;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 80%;
+  text-align: center;
+}
+.logo {
+  width: 40vh;
+}
+.hero {
+  max-width: 800px;
+  margin: auto;
+  padding: 120px 20px;
+}
+.hero h2 {
+  margin: 40px 0 25px;
+  font-size: 21px;
+  color: white;
+}
+.hero h3 {
+  font-size: 13px;
+  margin-bottom: 15px;
+  line-height: 1.5;
+  color: white;
+} /**************** CTA ****************/
+.cta {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 10px 20px;
+  background: #ff6a00;
+  color: white;
+  border-radius: 40px;
+  text-decoration: none;
+} /******************* PTSD GRID ****************/
+main {
+  background: url(img/baggrundmain.png) center/cover;
+}
+.h2 {
+  text-align: center;
+  padding-top: 80px;
+  margin-bottom: 60px;
+  font-size: 70px;
+  color: white;
+}
+.gridforside_1-1-1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  max-width: 900px;
+  margin: auto;
+}
+.gridforside_1-1-1-1 img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  padding: 11px;
+}
+.gridforside_1-1-1-1 p {
+  color: white;
+  font-size: 12px;
+  font-weight: 400;
+  padding: 0 10px;
+} /******************* Historier ****************/
+
+.historier-sektion {
+  background: #121212;
+  margin: 100px 0;
+  text-align: center;
+  padding-bottom: 80px;
+}
+
+.historier-sektion h2 {
+  color: white;
+  margin: 85px 0;
+  font-size: 52px;
+  font-weight: 300;
+}
+
+/* slider container */
+.slider {
+  position: relative;
+  max-width: 1100px;
+  margin: auto;
+  overflow: hidden;
+}
+
+/* række af slides */
+.slides {
+  display: flex;
+  transition: transform 0.4s ease;
+}
+
+.slide {
+  min-width: 100%;
+  flex-shrink: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.slide a {
+  display: block;
+  width: 100%;
+  max-width: 350px;
+}
+
+.slide img {
+  width: 100%;
+  max-width: 340px;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+  border-radius: 5px;
+}
+
+.slide p {
+  color: white;
+  font-weight: 350;
+  text-align: left;
+  align-items: center;
+  width: 90%;
+  max-width: 330px;
+  margin: 5px 0 0 0;
+  padding-top: 10px;
+}
+/* knapper */
+.prev,
+.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 35px;
+  height: 35px;
+  background: #ff6a00;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* placering */
+.prev {
+  left: 20px;
+}
+.next {
+  right: 20px;
+}
+.prev:hover,
+.next:hover {
+  background: #e45f00;
+}
+
+/**************** Citat afsnit ****************/
+.citatsektion {
+  text-align: center;
+  padding-bottom: 30px;
+  margin-top: -20px;
+}
+h2.citat1 {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 36px;
+  font-family: k2d, sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  color: white;
+}
+h2.citat2 {
+  margin-top: 0px;
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: 19.1px;
+  font-family: k2d, sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  color: white;
+}
+p.citat4 {
+  margin-bottom: 50px;
+  text-align: center;
+  font-size: 10px;
+  font-weight: 400;
+  font-style: italic;
+  color: rgb(255, 255, 255);
+}
+h3.citat3 {
+  margin-top: 60px;
+  margin-bottom: 10px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  color: rgb(229, 86, 9);
+}
+.cta {
+  display: inline-block;
+  padding: 2px 15px;
+  background: rgb(241, 104, 0);
+  color: white;
+  text-decoration: none;
+  border-radius: 40px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/******************* Podcast ****************/
+.podcast-sektion {
+  background: #121212;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+.h2podcast {
+  font-size: 60px;
+  margin-bottom: 60px;
+}
+.undertitel {
+  font-size: 21px;
+  font-weight: 500;
+}
+.kvindesilhuet {
+  width: 350px;
+  margin-bottom: 20px;
+}
+.podcasttekst {
+  max-width: 450px;
+  font-size: 16px;
+  font-weight: 350;
+  margin-top: -65px;
+  color: white;
+  padding-top: 85px;
+  padding-left: 60px;
+  padding-bottom: 50px;
+  padding-right: 35px;
+  text-align: left;
+}
+.podcastx3 {
+  font-size: 30px;
+}
+.podcastorange {
+  color: #ff6a00;
+} /******************* Community ****************/
+.community-sektion {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+  padding: 50px;
+}
+.community-sektion h2 {
+  font-size: 60px;
+  margin: 100px 0;
+  color: white;
+}
+.community-sektion img {
+  width: 75%;
+  max-width: 450px;
+  margin: 0 auto 20px;
+}
+.community-sektion p {
+  max-width: 340px;
+  margin: 0 auto 100px;
+  text-align: left;
+  color: white;
+  font-size: 16px;
+  font-weight: 450;
+}
+/******************* Footer ****************/
+footer {
+  background: #121212;
+  color: white;
+  min-height: 70px;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+  position: relative;
+}
+.h2change {
+  color: #ffffff;
+  font-size: 40px;
+  padding-top: 50px;
+}
+.h2together {
+  color: #ff6a00;
+  font-size: 60px;
+  padding-bottom: 10px;
+}
+footer a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+}
+footer a:hover {
+  color: #ff6a00;
+}
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-bottom img {
+  width: 110px;
+  padding-bottom: 52px;
+  padding-top: 60px;
+  padding-left: 10px;
+  padding-right: 20px;
+}
+.footer-bottom p {
+  font-size: 10px;
+  opacity: 0.7;
+  padding-top: 80px;
+}
+
+/**************** Underside Historierne **************/
+
+.historier-intro {
+  padding: 30px 20px;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+
+.historier-intro h2 {
+  font-size: 50px;
+  margin-bottom: 5px;
+  padding-top: 110px;
+}
+
+.historier-intro h3 {
+  font-size: 18px;
+  margin-bottom: 40px;
+  font-weight: 400;
+}
+
+.krudsedulle {
+  position: absolute;
+  right: 40px;
+  top: 75px;
+  width: 110px;
+}
+
+/* billede + tekst */
+
+.historie-intro {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  max-width: 1100px;
+  margin: auto;
+  align-items: center;
+}
+
+.historie-intro img {
+  width: 70%;
+  display: block;
+  margin: 0% auto;
+  border-radius: 6px;
+}
+
+.historie-tekst {
+  text-align: left;
+  line-height: 1.6;
+  font-size: 14px;
+  padding: 23px;
+}
+
+.historie-tekst p {
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+/**************** Historierne grid ****************/
+.historier-grid {
+  background: #121212;
+  color: white;
+  text-align: center;
+  padding: 30px 30px;
+}
+.historier-grid h2 {
+  font-size: 25px;
+  padding-top: 5px;
+}
+.historier-grid h3 {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+.historier-grid .historier-intro {
+  color: #ff6a00;
+  font-size: 11px;
+  margin-bottom: 20px;
+}
+
+/**************** Personerne grid ****************/
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.grid a {
+  position: relative;
+  display: block;
+  overflow: hidden;
+}
+
+.grid a p {
+  position: absolute;
+  bottom: 140px;
+  left: 80px;
+
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+
+  background: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.grid img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 6px;
+  transition:
+    transform 0.4s ease,
+    filter 0.4s ease;
+}
+
+/* hover effekt */
+
+.grid a:hover img {
+  transform: scale(1.08);
+  filter: brightness(0.8);
+}
+
+/**************** Hover portætbilleder ****************/
+
+/* hover-billede */
+.hover-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 6px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* klart billede ved hover */
+.grid a:hover .hover-img {
+  opacity: 1;
+}
+/****************** Underside Hanna *********/
+
+.hanna-sektion {
+  background: url(img/baggrundmain.png) center/cover no-repeat;
+  padding: 60px 20px;
+  color: white;
+  position: relative;
+}
+
+/* krusedulle */
+
+.krudsedulle-top {
+  position: absolute;
+  right: 15px;
+  top: 20px;
+  width: 60px;
+}
+
+/* GRID */
+
+.hanna-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* tekst */
+
+.hanna-tekst {
+  font-family: k2d, sans-serif;
+  font-size: 28px;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.citat {
+  color: #ff6a00;
+  font-style: italic;
+  font-size: 19px;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.highlight {
+  color: hsl(25, 100%, 50%);
+  font-weight: 700;
+  font-size: 25px;
+  margin-top: 40px;
+}
+
+/* almindelig brødtekst (hvis du har p inde) */
+.hanna-grid p {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+/* billede */
+
+.hanna-billede img {
+  width: 80%;
+  max-width: 350px;
+  text-align: center;
+  margin: auto;
+  display: block;
+  border-radius: 6px;
+  padding-block: 10px;
+  object-fit: cover;
+}
+
+.side-citat {
+  color: #ff6a00;
+  margin-top: 80px;
+  font-weight: 700;
+  text-align: center;
+  font-size: 27px;
+}
+
+.navn {
+  margin-top: 50px;
+  font-size: 25px;
+  text-align: center;
+  opacity: 0.8;
+}
+
+/**************** andre historier ****************/
+
+.andre-historier {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.andre-historier h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.andre-historier h3 {
+  margin-bottom: 30px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+.historie-slider {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.historie-slider img {
+  width: 140px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/**************** Cta ****************/
+
+.cta-historier {
+  background: url(img/baggrundmain.png) center/cover;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.cta-historie {
+  color: #ff6a00;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.ptsd-logo {
+  width: 60px;
+  margin-bottom: 15px;
+}
+/******************* !!! DESKTOP !!! ****************/
+@media (min-width: 900px) {
+  /******** PTSD *********/
+  .gridforside_1-1-1-1 {
+    grid-template-columns: repeat(4, 1fr);
+    max-width: 1200px;
+  }
+
+  /************* Menu Desktop **********************/
+  .burger {
+    right: 40px;
+    top: 40px;
+  }
+  .menu {
+    right: 40px;
+    top: 90px;
+  }
+  .line {
+    width: 35px;
+    height: 4px;
+    margin: 7px 0;
+  }
+
+  /************** Hero afsnit Desktop *****************/
+  .hero-header {
+    height: 152vh;
+  }
+  .logo {
+    margin-top: 100px;
+    width: 95vh;
+  }
+  .hero {
+    max-width: 800px;
+    margin: auto;
+    padding: 100px 0px;
+  }
+  .hero h2 {
+    margin: 60px 0 30px;
+    font-size: 41px;
+    color: white;
+  }
+  .hero h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+    color: white;
+  }
+  .cta {
+    margin-bottom: 100px;
+  }
+
+  /********** Historierne afsnit Desktop **************/
+  .historier-sektion h2 {
+    font-size: 70px;
+  }
+  .slider {
+    max-width: 1100px;
+  }
+  .slides {
+    display: flex;
+  }
+  .slide {
+    min-width: 33.333%;
+    align-items: center;
+  }
+
+  .slide img {
+    max-width: 300px;
+    height: 400px;
+    padding: 10px;
+  }
+
+  .slide p {
+    max-width: 300px;
+    font-size: 15px;
+    padding: 0 15px;
+    font-size: 14px;
+  }
+
+  .prev {
+    left: 0px;
+  }
+  .next {
+    right: 0px;
+  }
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+
+  /**************** Citat afsnit – Desktop ****************/
+  .citatsektion {
+    text-align: center;
+    padding-bottom: 70px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  h2.citat1 {
+    margin-top: 140px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 79px;
+    font-weight: 500;
+    font-style: normal;
+    line-height: 1.2;
+  }
+  h2.citat2 {
+    margin-top: 0px;
+    margin-bottom: 50px;
+    text-align: center;
+    font-size: 39px;
+    font-weight: 500;
+  }
+  h3.citat3 {
+    margin-top: 100px;
+    text-align: center;
+    font-size: 40px;
+    font-weight: 500;
+    color: rgb(229, 86, 9);
+  }
+  p.citat4 {
+    margin-bottom: 40px;
+    text-align: center;
+    justify-content: left;
+    padding: 0px;
+    font-size: 20px;
+    font-weight: 400;
+    font-style: italic;
+  }
+  .cta {
+    display: inline-block;
+    font-weight: 600;
+    font-size: 20px;
+  } /******************* Podcast – Desktop ****************/
+  .podcast-sektion {
+    background: #121212;
+    color: white;
+    padding: 160px 40px;
+  } /* titel */
+  .h2podcast {
+    font-size: 70px;
+    font-weight: 400;
+    margin-bottom: 80px;
+    text-align: center;
+  } /* GRID LAYOUT */
+  .podcast-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 120px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: start;
+  } /* venstre */
+  .podcast-venstre {
+    display: flex;
+    flex-direction: column;
+  }
+  .kvindesilhuet {
+    width: 420px;
+    margin-bottom: 40px;
+  }
+  .undertitel {
+    font-size: 23.5px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    padding-right: 20px;
+    padding-inline: 0px;
+    text-align: left;
+  }
+  .podcasttekst {
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1.7;
+    max-width: 600px;
+    padding-inline: 0px;
+  } /* højre */
+  .podcastx3 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .podcastx3 h2 {
+    font-size: 83px;
+    line-height: 0.95;
+    margin: 0;
+    letter-spacing: -1px;
+  }
+  .podcastorange {
+    color: #ff6a00;
+  } /* CTA */
+  .cta {
+    margin-top: 50px;
+    display: inline-block;
+    padding: 10px 16px;
+    background: #ff6a00;
+    color: white;
+    text-decoration: none;
+    border-radius: 40px;
+    font-weight: 600;
+  }
+
+  /******************* Community – Desktop ****************/
+  .community-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 80px;
+  }
+  .community-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .community-sektion h2 {
+    font-size: 70px;
+    font-weight: 400;
+    margin: 105px;
+  }
+  .community-item img {
+    width: 110%;
+    max-width: none;
+    margin-bottom: 25px;
+  }
+  .community-item p {
+    max-width: 100%;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+  }
+  .community-sektion {
+    padding: 0px;
+  }
+
+  /******************* Footer – Desktop ****************/
+  .h2change {
+    font-size: 75px;
+  }
+  .h2together {
+    font-size: 80px;
+  }
+  .footer-bottom img {
+    width: 250px;
+    padding-bottom: 80px;
+    padding-top: 60px;
+    padding-left: 40px;
+    padding-right: 50px;
+  }
+
+  /*************** Underside Historierne - Desktop ***********/
+  nav {
+    position: relative;
+    width: 100%;
+    z-index: 1000;
+  }
+
+  .historier-intro p-orange {
+    padding: 20 40 100 40px;
+  }
+
+  .historier-intro h2 {
+    font-size: 95px;
+  }
+
+  .historier-intro h3 {
+    font-size: 25px;
+  }
+
+  .krudsedulle {
+    position: absolute;
+    right: 190px;
+    top: 110px;
+    width: 170px;
+  }
+  /* billede + tekst */
+
+  .historie-intro {
+    grid-template-columns: 1fr 2fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  .historie-intro img {
+    width: 115%;
+  }
+
+  .historie-tekst {
+    font-size: 20.5px;
+    font-weight: 350;
+  }
+
+  /* Historier grid */
+  .historier-grid {
+    padding-top: 80px;
+    margin-bottom: -60px;
+  }
+
+  .historier-grid h2 {
+    font-size: 50px;
+  }
+
+  .historier-grid h3 {
+    font-size: 30px;
+  }
+  .historier-grid .historier-intro {
+    color: #ff6a00;
+    font-size: 20px;
+    padding-block: 50px;
+  }
+
+  /* Personerne grid */
+
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: 1100px;
+  }
+
+  .grid img {
+    height: 420px;
+    object-fit: cover;
+  }
+
+  .hanna-hover,
+  .soeren-hover,
+  .emilie-hover,
+  .morten-hover {
+    height: 420px;
+  }
+  /*************** Underside Hanna - Desktop ***********/
+  .hanna-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    max-width: 1100px;
+    margin: auto;
+    align-items: start;
+  }
+
+  .hanna-venstre {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hanna-hoejre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .hanna-tekst {
+    font-size: 70px;
+    text-align: left;
+    padding-bottom: 80px;
+  }
+
+  .hanna-grid p {
+    font-size: 17px;
+    text-align: left;
+  }
+  .hanna-billede {
+    margin-top: 185px;
+  }
+
+  .citat {
+    font-size: 25px;
+  }
+
+  .side-citat {
+    font-size: 39px;
+    margin-top: 90px;
+    text-align: left;
+  }
+
+  .navn {
+    font-size: 175px;
+    text-align: left;
+    margin-top: 100px;
+  }
+
+  /* Andre historier */
+
+  .andre-historier {
+    padding: 100px 20px;
+  }
+
+  .andre-historier h2 {
+    font-size: 40px;
+  }
+
+  .andre-historier h3 {
+    font-size: 18px;
+  }
+
+  .historie-slider img {
+    width: 180px;
+    height: 260px;
+  }
+}
